@@ -1,6 +1,3 @@
-배민찬 서비스 Step0
-================
-
 ### 페어 방식
  - 단계별로 - but 유동적
 
@@ -19,7 +16,7 @@
  - Optimize Import (ctrl + option + o)
 
 ### Domain Model 설계
-
+![model 다이어그램](https://user-images.githubusercontent.com/3901276/43073618-4036001a-8eb5-11e8-80b5-8ea01bd91e1a.png)
 
 
 
