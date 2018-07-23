@@ -6,10 +6,13 @@
  -  영어로 작성하되 본문은 bullet 형식.
  - Example
 
-    ```feat: Summarize changes in around 50 characters or less```
+  ```
+     feat: Summarize changes in around 50 characters or less
 
- - Bullet points are okay, too
- - Typically a hyphen or asterisk is used for the bullet, preceded by a single space, with blank lines in between, but conventions vary here
+     - Bullet points are okay, too
+     - Typically a hyphen or asterisk is used for the bullet, preceded by a single space, with blank lines in 
+        between, but conventions vary here
+  ```
 
 ### Commit 전 할 일(필수)
  - Formatting (command + option + l)
