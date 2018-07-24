@@ -43,10 +43,16 @@
 			…
 		}
 	],
-	“error”: {
-		“field”: “email”,
-		“message”: “asdf”
-	},  // 에러 발생했을 때만 포함
+	“error”: [
+		{
+			“field”: “email”,
+			“message”: “asdf”
+		},
+		{
+			“field”: “email”,
+			“message”: “asdf”
+		}  // 에러 발생했을 때만 포함
+	],
 	“message”: “” // 성공시 필요한 메세지 있을시 첨부
 }
 ```
